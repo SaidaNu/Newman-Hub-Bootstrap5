@@ -1,0 +1,25 @@
+/* header section styles */
+.header__logo {
+  height: 70px;
+  width: 70px;
+  margin-left: 5px;
+}
+
+/* intro section styles */
+.intro {
+  height: 120vh;
+  background: url("./images/intro.jpg");
+  background-size: cover;
+}
+
+/* about us section styles */
+.about_us__image {
+  padding-top: 20px;
+  width: 500px;
+}
+
+/* carousel section styles */
+.carousel__container {
+  height: 600px;
+  width: 700px;
+}
